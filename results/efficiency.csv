@@ -1,0 +1,5 @@
+system,total_params_M,trainable_params_M,disk_MB,train_min_selected_run,train_min_all_runs,test_seconds_median,tweets_per_second,single_tweet_latency_ms,test_macro_f1,device
+BiLSTM (random),4.38,4.38,17.7,1.8,,4.1,3742,1.5,0.7223,Tesla T4
+BiLSTM + GloVe,4.38,0.34,17.7,2.4,14.2,3.6,4179,1.5,0.7323,Tesla T4
+DistilBERT,66.96,66.96,268.6,5.8,30.5,33.9,447,5.0,0.7512,Tesla T4
+BERTweet,134.91,134.91,544.5,10.6,57.0,58.2,260,9.6,0.7636,Tesla T4

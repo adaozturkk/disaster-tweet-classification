@@ -1,0 +1,14 @@
+class,priority,BiLSTM (random),BiLSTM + GloVe,DistilBERT,BERTweet
+injured/dead,high,0.9957,0.9968,0.9969,0.9975
+displaced,high,0.9907,0.9937,0.9974,0.9974
+requests,high,0.9446,0.9519,0.9655,0.9671
+missing/found,high,0.9913,0.9972,0.9975,0.9901
+rescue/donation,medium,0.9682,0.9721,0.9772,0.9804
+infrastructure,medium,0.9761,0.9800,0.9828,0.9851
+caution/advice,medium,0.9616,0.9665,0.9708,0.9754
+other relevant,low,0.8749,0.8821,0.8904,0.8945
+sympathy,low,0.9717,0.9758,0.9782,0.9806
+not humanitarian,low,0.9252,0.9336,0.9462,0.9543
+macro AUC (OvR),,0.9600,0.9650,0.9703,0.9722
+weighted AUC (OvR),,0.9537,0.9584,0.9638,0.9669
+high vs other AUC,,0.9716,0.9760,0.9811,0.9840

@@ -1,0 +1,4 @@
+system,test_accuracy,test_macro_f1,test_weighted_f1,high_recall,high_precision,missed_urgent,false_alarms,trainable_params,stored_update_MB
+DistilBERT,0.7717,0.7512,0.7648,0.902,0.827,278,533,66961162,268.6
+BERTweet,0.7848,0.7636,0.7795,0.908,0.835,260,509,134907658,539.7
+BERTweet + LoRA,0.7821,0.7589,0.7754,0.919,0.822,230,562,1188106,4.8

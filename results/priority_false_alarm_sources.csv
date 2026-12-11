@@ -1,0 +1,8 @@
+true_class,BiLSTM (random),BiLSTM + GloVe,DistilBERT,BERTweet
+rescue/donation,201,224,203,185
+other relevant,123,98,97,108
+sympathy,107,92,99,91
+not humanitarian,94,88,70,56
+caution/advice,57,50,39,38
+infrastructure,36,42,25,31
+total,618,594,533,509

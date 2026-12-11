@@ -1,0 +1,6 @@
+{
+  "note": "Chosen on the validation set only (Step 7.5). t_review: smallest confidence threshold with >= 90% validation accuracy above it. t_alert: largest threshold on the summed high-priority probability keeping >= 95% validation high-priority recall.",
+  "BERTweet":       {"t_review": 0.85, "val_accuracy_above_t_review": 0.9007, "val_share_sent_to_review": 0.3603, "t_alert": 0.12, "val_high_recall_at_t_alert": 0.9512, "val_high_precision_at_t_alert": 0.7300, "val_share_alerted": 0.2433, "val_high_recall_argmax": 0.9065, "val_high_precision_argmax": 0.8369},
+  "DistilBERT":     {"t_review": 0.85, "val_accuracy_above_t_review": 0.9087, "val_share_sent_to_review": 0.4138, "t_alert": 0.10, "val_high_recall_at_t_alert": 0.9519, "val_high_precision_at_t_alert": 0.6970, "val_share_alerted": 0.2550, "val_high_recall_argmax": 0.9017, "val_high_precision_argmax": 0.8367},
+  "BiLSTM + GloVe": {"t_review": 0.85, "val_accuracy_above_t_review": 0.9085, "val_share_sent_to_review": 0.4403, "t_alert": 0.09, "val_high_recall_at_t_alert": 0.9533, "val_high_precision_at_t_alert": 0.6466, "val_share_alerted": 0.2752, "val_high_recall_argmax": 0.8962, "val_high_precision_argmax": 0.8160}
+}

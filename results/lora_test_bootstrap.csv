@@ -1,0 +1,3 @@
+comparison,observed_diff,ci95_low,ci95_high,share_LoRA_better
+BERTweet + LoRA - BERTweet,-0.0047,-0.0116,0.0016,0.080
+BERTweet + LoRA - DistilBERT,0.0077,0.0008,0.0145,0.985

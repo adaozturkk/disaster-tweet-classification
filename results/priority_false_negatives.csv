@@ -1,0 +1,17 @@
+system,class,support,recall,false_negatives,fn_to_other_high,fn_to_medium,fn_to_low
+BiLSTM (random),injured_or_dead_people,1447,0.937,91,20,29,42
+BiLSTM + GloVe,injured_or_dead_people,1447,0.943,82,18,26,38
+DistilBERT,injured_or_dead_people,1447,0.948,75,11,26,38
+BERTweet,injured_or_dead_people,1447,0.952,70,14,20,36
+BiLSTM (random),displaced_people_and_evacuations,790,0.886,90,16,44,30
+BiLSTM + GloVe,displaced_people_and_evacuations,790,0.919,64,12,25,27
+DistilBERT,displaced_people_and_evacuations,790,0.932,54,12,25,17
+BERTweet,displaced_people_and_evacuations,790,0.944,44,9,24,11
+BiLSTM (random),requests_or_urgent_needs,521,0.618,199,9,136,54
+BiLSTM + GloVe,requests_or_urgent_needs,521,0.633,191,9,117,65
+DistilBERT,requests_or_urgent_needs,521,0.660,177,11,128,38
+BERTweet,requests_or_urgent_needs,521,0.670,172,10,120,42
+BiLSTM (random),missing_or_found_people,72,0.778,16,9,1,6
+BiLSTM + GloVe,missing_or_found_people,72,0.806,14,11,2,1
+DistilBERT,missing_or_found_people,72,0.806,14,8,3,3
+BERTweet,missing_or_found_people,72,0.792,15,8,2,5

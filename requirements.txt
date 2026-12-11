@@ -1,0 +1,16 @@
+# Google Colab (T4 GPU) already provides torch, transformers, numpy, pandas,
+# scikit-learn and matplotlib; the notebooks install the rest with pip.
+# Versions of the reported runs are given as lower bounds.
+torch>=2.14
+transformers>=5.23
+datasets>=4.8
+peft>=0.22
+evaluate
+accelerate
+huggingface_hub
+emoji
+gradio
+numpy>=2.4
+pandas>=2.2
+scikit-learn
+matplotlib

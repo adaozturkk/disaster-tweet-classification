@@ -1,0 +1,5 @@
+system,val_macro_f1,test_accuracy,test_macro_f1,test_weighted_f1,test_macro_precision,test_macro_recall,val_to_test_change,test_macro_f1_ci95_low,test_macro_f1_ci95_high
+BiLSTM (random),0.7196,0.7445,0.7223,0.7379,0.7144,0.7367,0.0027,0.7118,0.7327
+BiLSTM + GloVe,0.7387,0.7560,0.7323,0.7518,0.7160,0.7554,-0.0064,0.7217,0.7427
+DistilBERT,0.7510,0.7717,0.7512,0.7648,0.7395,0.7739,0.0002,0.7404,0.7612
+BERTweet,0.7632,0.7848,0.7636,0.7795,0.7501,0.7827,0.0004,0.7530,0.7733

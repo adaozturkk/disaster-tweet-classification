@@ -1,0 +1,5 @@
+comparison,observed_diff,ci95_low,ci95_high,share_first_better
+BiLSTM + GloVe - BiLSTM (random),0.0100,0.0016,0.0198,0.988
+DistilBERT - BiLSTM + GloVe,0.0189,0.0097,0.0276,1.000
+BERTweet - DistilBERT,0.0124,0.0051,0.0197,1.000
+BERTweet - BiLSTM + GloVe,0.0313,0.0223,0.0401,1.000

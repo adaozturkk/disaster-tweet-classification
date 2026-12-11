@@ -1,0 +1,74 @@
+# ---- Data (kept in Google Drive, never in the repo) ----
+data/
+datasets/
+*.parquet
+*.arrow
+*.feather
+*.tsv
+*.jsonl
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# ---- Models and checkpoints ----
+models/
+checkpoints/
+outputs/
+runs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+glove*/
+*.vec
+
+# ---- Secrets and credentials ----
+.env
+.env.*
+*.env
+secrets/
+*secret*
+*credential*
+hf_token*
+kaggle.json
+client_secret*.json
+service_account*.json
+*.pem
+*.key
+*.p12
+.netrc
+.huggingface/
+
+# ---- Experiment tracking / app artifacts ----
+wandb/
+mlruns/
+lightning_logs/
+.gradio/
+flagged/
+*.log
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- macOS ----
+Icon?

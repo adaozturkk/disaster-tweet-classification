@@ -1,0 +1,7 @@
+system,post_hoc,macro_f1_10class,high_precision,high_recall,high_f1,missed_urgent_fn,false_alarms_fp,requests_recall,average_precision
+BiLSTM (random),False,0.7223,0.801,0.879,0.838,342,618,0.618,0.9233
+BiLSTM + GloVe,False,0.7323,0.810,0.894,0.850,301,594,0.633,0.9320
+DistilBERT,False,0.7512,0.827,0.902,0.863,278,533,0.660,0.9439
+BERTweet,False,0.7636,0.835,0.908,0.870,260,509,0.670,0.9496
+DistilBERT (balanced),True,0.7473,0.792,0.919,0.851,230,683,0.718,0.9376
+BERTweet (balanced),True,0.7554,0.800,0.925,0.858,213,654,0.737,0.9433

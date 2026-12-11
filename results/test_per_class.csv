@@ -1,0 +1,41 @@
+system,class,priority,support,precision,recall,f1
+BiLSTM (random),injured_or_dead_people,high,1447,0.882,0.937,0.909
+BiLSTM + GloVe,injured_or_dead_people,high,1447,0.889,0.943,0.915
+DistilBERT,injured_or_dead_people,high,1447,0.915,0.948,0.931
+BERTweet,injured_or_dead_people,high,1447,0.910,0.952,0.930
+BiLSTM (random),displaced_people_and_evacuations,high,790,0.840,0.886,0.863
+BiLSTM + GloVe,displaced_people_and_evacuations,high,790,0.848,0.919,0.882
+DistilBERT,displaced_people_and_evacuations,high,790,0.857,0.932,0.893
+BERTweet,displaced_people_and_evacuations,high,790,0.841,0.944,0.890
+BiLSTM (random),requests_or_urgent_needs,high,521,0.487,0.618,0.545
+BiLSTM + GloVe,requests_or_urgent_needs,high,521,0.512,0.633,0.566
+DistilBERT,requests_or_urgent_needs,high,521,0.530,0.660,0.588
+BERTweet,requests_or_urgent_needs,high,521,0.582,0.670,0.623
+BiLSTM (random),missing_or_found_people,high,72,0.747,0.778,0.762
+BiLSTM + GloVe,missing_or_found_people,high,72,0.667,0.806,0.730
+DistilBERT,missing_or_found_people,high,72,0.744,0.806,0.773
+BERTweet,missing_or_found_people,high,72,0.722,0.792,0.755
+BiLSTM (random),rescue_volunteering_or_donation_effort,medium,4219,0.821,0.880,0.849
+BiLSTM + GloVe,rescue_volunteering_or_donation_effort,medium,4219,0.857,0.854,0.855
+DistilBERT,rescue_volunteering_or_donation_effort,medium,4219,0.854,0.882,0.868
+BERTweet,rescue_volunteering_or_donation_effort,medium,4219,0.871,0.886,0.878
+BiLSTM (random),infrastructure_and_utility_damage,medium,1617,0.752,0.842,0.795
+BiLSTM + GloVe,infrastructure_and_utility_damage,medium,1617,0.774,0.833,0.802
+DistilBERT,infrastructure_and_utility_damage,medium,1617,0.762,0.870,0.813
+BERTweet,infrastructure_and_utility_damage,medium,1617,0.786,0.857,0.820
+BiLSTM (random),caution_and_advice,medium,1070,0.632,0.673,0.652
+BiLSTM + GloVe,caution_and_advice,medium,1070,0.603,0.745,0.666
+DistilBERT,caution_and_advice,medium,1070,0.600,0.807,0.688
+BERTweet,caution_and_advice,medium,1070,0.664,0.789,0.721
+BiLSTM (random),other_relevant_information,low,2407,0.586,0.403,0.477
+BiLSTM + GloVe,other_relevant_information,low,2407,0.597,0.464,0.522
+DistilBERT,other_relevant_information,low,2407,0.647,0.419,0.509
+BERTweet,other_relevant_information,low,2407,0.635,0.471,0.541
+BiLSTM (random),sympathy_and_support,low,1772,0.855,0.775,0.813
+BiLSTM + GloVe,sympathy_and_support,low,1772,0.813,0.815,0.814
+DistilBERT,sympathy_and_support,low,1772,0.860,0.809,0.833
+BERTweet,sympathy_and_support,low,1772,0.850,0.835,0.842
+BiLSTM (random),not_humanitarian,low,1245,0.542,0.576,0.558
+BiLSTM + GloVe,not_humanitarian,low,1245,0.601,0.541,0.569
+DistilBERT,not_humanitarian,low,1245,0.626,0.606,0.616
+BERTweet,not_humanitarian,low,1245,0.641,0.632,0.637
